@@ -887,6 +887,43 @@ body:has(.recommends) main {
   border-radius: 999px;
 }
 
+.project-video {
+  margin: 1.75rem 0 0;
+  padding-top: 1.35rem;
+  border-top: 1px solid rgba(243, 238, 228, 0.45);
+  max-width: 42rem;
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--ink);
+  border: 3px solid var(--bone);
+  overflow: hidden;
+}
+
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@supports not (aspect-ratio: 16 / 9) {
+  .video-frame {
+    height: 0;
+    padding-bottom: 56.25%;
+  }
+}
+
+.project-video figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
 .site-footer {
   background: var(--orange);
   color: var(--ink);
