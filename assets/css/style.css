@@ -601,6 +601,10 @@ pre code {
   scroll-margin-top: 5.25rem;
 }
 
+#news {
+  scroll-margin-top: 6.5rem;
+}
+
 .block {
   margin-top: 3.25rem;
   padding-top: 1.6rem;
@@ -797,8 +801,7 @@ body:has(.recommends) main {
 
 #experience,
 #patents,
-#projects,
-#news {
+#projects {
   position: relative;
   z-index: 0;
   margin: 0;
@@ -808,8 +811,7 @@ body:has(.recommends) main {
 
 #experience::before,
 #patents::before,
-#projects::before,
-#news::before {
+#projects::before {
   content: "";
   position: absolute;
   z-index: -1;
@@ -846,13 +848,11 @@ body:has(.recommends) main {
   border-bottom: 8px solid var(--teal);
 }
 
-#projects,
-#news {
+#projects {
   color: var(--bone);
 }
 
-#projects::before,
-#news::before {
+#projects::before {
   background: var(--teal);
   border-top: 8px solid var(--bone);
   border-bottom: 8px solid var(--bone);
@@ -865,20 +865,15 @@ body:has(.recommends) main {
 #projects .season > summary h4,
 #projects .episode span,
 #projects p,
-#news h2,
-#news h3,
-#news p,
-#news figcaption {
+#projects figcaption {
   color: var(--bone);
 }
 
-#projects a,
-#news a {
+#projects a {
   color: var(--yellow);
 }
 
-#projects a:hover,
-#news a:hover {
+#projects a:hover {
   color: var(--lime);
 }
 
@@ -934,8 +929,23 @@ body:has(.recommends) main {
   line-height: 1.4;
 }
 
+#projects > .project-video + .project {
+  margin-top: 1.75rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid rgba(243, 238, 228, 0.45);
+}
+
+#projects > .project-video + .project > h3:first-child {
+  margin-top: 0;
+}
+
 .news-item {
   max-width: 42rem;
+}
+
+.news-item > h4 {
+  margin: 0.15rem 0 0.4rem;
+  font-size: 1.28rem;
 }
 
 .news-subhead {
@@ -981,6 +991,10 @@ body:has(.recommends) main {
 }
 
 @media (max-width: 760px) {
+  #news {
+    scroll-margin-top: 9.5rem;
+  }
+
   .news-viewer-frame {
     height: 65vh;
     min-height: 18rem;
@@ -1006,8 +1020,7 @@ body:has(.recommends) main {
 
 .site-header :focus-visible,
 .home-intro :focus-visible,
-#projects :focus-visible,
-#news :focus-visible {
+#projects :focus-visible {
   outline-color: var(--yellow);
 }
 
